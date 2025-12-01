@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Criar Evento</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <h1 class="logo">EventMaster</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="create.html" class="active">Criar Evento</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Criar Evento</h2>
+
+        <form id="form-evento">
+
+            <label>Nome do Evento</label>
+            <input type="text" id="nome" required>
+
+            <label>Tipo de evento</label>
+            <select id="tipo" required>
+                <option value="">Selecione</option>
+                <option value="Aniversário">Aniversário</option>
+                <option value="Churrasco">Churrasco</option>
+                <option value="Chá de fralda">Chá de fralda</option>
+                <option value="Chá revelação">Chá revelação</option>
+                <option value="Encontro de amigos">Encontro de amigos</option>
+                <option value="Casamento">Casamento</option>
+                <option value="Evento corporativo">Evento corporativo</option>
+                <option value="Outro">Outro</option>
+            </select>
+
+            <label>Data</label>
+            <input type="date" id="data" required>
+
+            <label>Local</label>
+            <input type="text" id="local" required>
+
+            <label>Os convidados contribuirão?</label>
+            <select id="contribuicao" required>
+                <option value="Nao">Não</option>
+                <option value="Sim">Sim</option>
+            </select>
+
+            <!-- CAMPO QUE APARECE SÓ SE FOR "SIM" -->
+            <div id="campo-contribuicao" style="display: none;">
+                <label>Descreva a contribuição (item ou valor em dinheiro)</label>
+                <textarea id="descricaoContribuicao" rows="3"></textarea>
+            </div>
+
+            <label>Descrição geral do evento</label>
+            <textarea id="descricao" rows="4"></textarea>
+
+            <button type="submit" class="btn">Salvar Evento</button>
+        </form>
+    </main>
+
+    <script src="js/create.js"></script>
+</body>
+</html>

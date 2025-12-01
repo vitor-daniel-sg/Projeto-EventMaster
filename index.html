@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meus Eventos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- MENU SUPERIOR -->
+    <header class="topbar">
+        <h1 class="logo">EventMaster</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="create.html">Criar Evento</a></li>
+             
+            </ul>
+        </nav>
+    </header>
+
+    <!-- LISTA DE EVENTOS -->
+    <main class="container">
+        <h2>Meus Eventos</h2>
+
+        <div class="filter-bar">
+
+            <div class="filter-group">
+                <label>Organizar por</label>
+                <select id="ordenarPor">
+                    <option value="">Selecione</option>
+                    <option value="data">Data</option>
+                    <option value="nome">Nome</option>
+                    <option value="tipo">Tipo</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Filtrar por</label>
+                <select id="campoFiltro">
+                    <option value="">Selecione</option>
+                    <option value="nome">Nome</option>
+                    <option value="tipo">Tipo</option>
+                    <option value="local">Local</option>
+                </select>
+
+                <input type="text" id="valorFiltro" placeholder="Digite para filtrar...">
+                <button id="btnFiltrar">Filtrar</button>
+            </div>
+
+        </div>
+
+
+        <div id="event-list"></div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

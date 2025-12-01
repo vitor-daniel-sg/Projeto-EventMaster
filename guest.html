@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Participar do Evento</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main class="container">
+    <h2 id="event-name"></h2>
+    <p id="event-description"></p>
+
+    <form id="form-guest">
+        <label>Seu nome</label>
+        <input type="text" id="guest-name" required>
+
+        <div id="guest-contribution" style="display:none;">
+            <label>Sua contribuição (valor ou item)</label>
+            <input type="text" id="guest-contrib-text">
+        </div>
+
+        <button type="submit" class="btn">Confirmar presença</button>
+    </form>
+</main>
+
+<script src="js/guest.js"></script>
+</body>
+</html>
