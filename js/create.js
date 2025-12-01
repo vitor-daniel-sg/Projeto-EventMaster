@@ -44,6 +44,7 @@ document.getElementById("form-evento").addEventListener("submit", (e) => {
     const nome = document.getElementById("nome").value;
     const tipo = document.getElementById("tipo").value;
     const data = document.getElementById("data").value;
+    const hora = document.getElementById("hora").value;
     const local = document.getElementById("local").value;
     const contribui = document.getElementById("contribuicao").value;
     const descContrib = document.getElementById("descricaoContribuicao").value;
@@ -53,6 +54,7 @@ document.getElementById("form-evento").addEventListener("submit", (e) => {
         nome,
         tipo,
         data,
+        hora,
         local,
         contribui,
         contribuicaoDescricao: descContrib,

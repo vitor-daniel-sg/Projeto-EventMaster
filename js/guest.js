@@ -5,6 +5,8 @@ const eventId = params.get("id");
 const events = JSON.parse(localStorage.getItem("events")) || [];
 const event = events[eventId];
 
+
+
 // Se não existir evento, bloqueia
 if (!event) {
   document.body.innerHTML = "<h2>Evento não encontrado.</h2>";
@@ -13,6 +15,14 @@ if (!event) {
 // Preencher informações do evento
 document.getElementById("event-name").innerText = event.nome;
 document.getElementById("event-description").innerText = event.descricao;
+
+const contribInfo = document.getElementById("event-contribution");
+
+// SE tiver contribuição, mostra
+if (event.contribui === "Sim" && event.contribuicaoDescricao) {
+    contribInfo.style.display = "block";
+    contribInfo.innerText = "Contribuição solicitada: " + event.contribuicaoDescricao;
+}
 
 // Se tiver contribuição → mostrar campo
 if (event.contribui === "Sim") {

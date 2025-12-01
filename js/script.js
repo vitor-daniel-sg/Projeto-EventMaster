@@ -1,3 +1,10 @@
+function formatarData(data) {
+    if (!data) return "Data não definida";
+
+    const [ano, mes, dia] = data.split("-");
+    return `${dia}/${mes}/${ano}`;
+}
+
 function loadEvents() {
     return JSON.parse(localStorage.getItem("events")) || [];
 }
@@ -30,9 +37,9 @@ function renderEvents() {
             <h3>${ev.nome}</h3>
 
             <p><strong>Tipo:</strong> ${ev.tipo}</p>
-            <p><strong>Data:</strong> ${ev.data}</p>
+            <p><strong>Data:</strong> ${formatarData(ev.data)}</p>
+            <p><strong>Horário:</strong> ${ev.hora || "Não informado"}</p>
             <p><strong>Local:</strong> ${ev.local}</p>
-
             <p class="share-link">
                 <strong>Link para convidados:</strong>
                 <a class="event-link" href="${link}" target="_blank">Entrar no evento</a>
